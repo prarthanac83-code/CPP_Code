@@ -31,3 +31,32 @@
 //     System.out.println("Multiplication of two numbers is " + (a*b));
 //     }
 // }
+
+// 5 Division
+// public class A1{
+//     public static void main(String args[]){
+//         int a = 16;
+//         int b = 2;
+//         System.out.println("Division of two numbers is " + (a/b));
+//     }
+// }
+
+//6 ++ and --
+// public class A1{
+//     public static void main(String args[]){
+//     int x = +10;
+//     System.out.println(x);
+//     System.out.println(-x);
+//     }
+// } 
+
+//7 preincrement and postincrement
+public class A1{
+    public static void main(String[] args) {
+        int x = 10;
+        int y = 12;
+        System.out.println(++x);
+        System.out.println(y++);
+    }
+}
+
