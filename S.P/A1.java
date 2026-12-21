@@ -51,12 +51,14 @@
 // } 
 
 //7 preincrement and postincrement
-public class A1{
-    public static void main(String[] args) {
-        int x = 10;
-        int y = 12;
-        System.out.println(++x);
-        System.out.println(y++);
-    }
-}
+// public class A1{
+//     public static void main(String[] args) {
+//         int x = 10;
+//         int y = 12;
+//         System.out.println(++x);
+//         System.out.println(y++);
+//     }
+// }
+
+//8 
 
